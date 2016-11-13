@@ -1,0 +1,1 @@
+This is wiki of robotic farm project which is part of senior project that is conducted wiht Özyeğin University.
